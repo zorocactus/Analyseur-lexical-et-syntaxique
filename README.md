@@ -17,7 +17,7 @@ Mini-compilateur realise avec **Flex** et **Bison** pour le langage defini dans 
 ## Structure du projet
 
 ```text
-Hadjsahraoui/
+Mini-compilateur/
 |-- lexical.l          # Analyseur lexical Flex
 |-- syntax.y           # Grammaire et analyseur syntaxique Bison
 |-- ts.h               # Interface de la table des symboles
@@ -28,7 +28,6 @@ Hadjsahraoui/
 |-- Scanner.exe        # Executable deja compile
 |-- test.txt           # Programme source d'exemple
 |-- com.bat            # Script de compilation et d'execution
-|-- Rapport devoir maison compil.pdf
 ```
 
 ## Prerequis
@@ -52,7 +51,7 @@ gcc --version
 Depuis le dossier contenant les fichiers sources :
 
 ```bat
-cd Hadjsahraoui
+cd Mini-compilateur
 flex lexical.l
 bison -d syntax.y
 gcc lex.yy.c syntax.tab.c ts.c -o Scanner.exe
