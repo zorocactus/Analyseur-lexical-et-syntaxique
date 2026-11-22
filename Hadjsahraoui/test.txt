@@ -1,0 +1,26 @@
+Script ACAD_B;
+Vars
+count , limit: Int;
+count , limit: Int;
+tab: Array of Int;
+tab: Array of Int;
+tab: Array of Int;
+Code
+Begin
+{
+    count := z+5/0;
+    If (count > 5) {
+        limit := 100;
+    } Else {
+        limit := 0;
+    } EndIf;
+    
+    For i de 1 à 10 pas 1 {
+        count := count + 1;
+    }
+
+    Do {
+        limit := limit + 1;
+    } While (limit < 100);
+}
+Finish
